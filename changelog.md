@@ -1,3 +1,7 @@
+# 1.1.0
+- updated for Geode 6.1.0 & GD 2.2091
+- fixed level order being inconsistent
+
 # 1.0.6
 - added option to change the pinned level names color!
 - also did a lil rewrite
